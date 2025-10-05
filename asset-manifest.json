@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/discom-queue-system/static/css/main.743684ac.css",
+    "main.js": "/discom-queue-system/static/js/main.209e262a.js",
+    "static/js/488.83fda553.chunk.js": "/discom-queue-system/static/js/488.83fda553.chunk.js",
+    "index.html": "/discom-queue-system/index.html",
+    "main.743684ac.css.map": "/discom-queue-system/static/css/main.743684ac.css.map",
+    "main.209e262a.js.map": "/discom-queue-system/static/js/main.209e262a.js.map",
+    "488.83fda553.chunk.js.map": "/discom-queue-system/static/js/488.83fda553.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.743684ac.css",
+    "static/js/main.209e262a.js"
+  ]
+}
